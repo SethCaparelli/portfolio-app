@@ -22,13 +22,14 @@ function renderAt(path: string) {
 }
 
 describe('Menu', () => {
-  it('renders all 8 category icons', () => {
+  it('renders all 9 category icons', () => {
     renderAt('/');
     for (const label of [
       'Apps',
       'Cactus',
       'Tree',
       'Sculpture',
+      'Lighter Jawns',
       'Vessel',
       'Painting',
       'Advertising',

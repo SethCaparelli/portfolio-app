@@ -3,6 +3,7 @@ export type CategoryKey =
   | 'cactus'
   | 'tree'
   | 'sculpture'
+  | 'lighter-jawns'
   | 'vessel'
   | 'painting'
   | 'advertising'

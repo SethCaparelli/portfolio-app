@@ -10,6 +10,7 @@ const menuLabels: Record<CategoryKey, string> = {
   cactus: 'Cactus',
   tree: 'Tree',
   sculpture: 'Sculpture',
+  'lighter-jawns': 'Lighter Jawns',
   vessel: 'Vessel',
   painting: 'Painting',
   advertising: 'Advertising',

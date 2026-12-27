@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 80" width="48" height="80" fill="none" stroke="#ff6fae" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lighter Jawns</title>
+  <path d="M14 20V7.5L24 5.5"/>
+  <path d="M14 20H36V15.5H30.5L29 10.8"/>
+  <circle cx="27.5" cy="6.3" r="4.6"/>
+  <path d="M30.5 13H37.5"/>
+  <path d="M11.5 20H36.5C39.5 22 41 25 40.5 28.5C45 31 46.5 36 45 40.5C44.5 44 42 46 42 49C42 54 43.5 57 42.5 62C41.5 67 40 71 38.5 75C38 77.5 36.5 78.5 34 78.5H14C11.5 78.5 10 77.5 9.5 75C8 71 6.5 67 5.5 62C4.5 57 6 54 6 49C6 46 3.5 44 3 40.5C1.5 36 3 31 7.5 28.5C7 25 8.5 22 11.5 20Z"/>
+  <circle cx="14.5" cy="37" r="5.8"/>
+  <circle cx="33.5" cy="37" r="5.8"/>
+  <circle cx="15.5" cy="38" r="1.9" fill="#ff6fae" stroke="none"/>
+  <circle cx="32.5" cy="38" r="1.9" fill="#ff6fae" stroke="none"/>
+  <path d="M22.5 41C20 45 20.5 48 24 48C27.5 48 28 45 25.5 41"/>
+  <path d="M11.5 55C19 52.5 29 52.5 36.5 55C36.5 60 33 63.5 29.5 64.5M11.5 55C11.5 60 15 63.5 18.5 64.5"/>
+  <path d="M16 54V58H20V53.3M28 53.3V58H32V54"/>
+  <path d="M18.5 62C18.5 60 29.5 60 29.5 62V69C29.5 75 18.5 75 18.5 69Z"/>
+</svg>

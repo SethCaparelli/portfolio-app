@@ -45,6 +45,14 @@ const items: MenuItem[] = [
     to: '/sculpture',
   },
   {
+    key: 'lighter-jawns',
+    id: 'lighter-jawns-icon',
+    icon: '/assets/icons/lighter-jawns-icon.svg',
+    iconColor: '/assets/icons/lighter-jawns-icon-color.svg',
+    label: 'Lighter Jawns',
+    to: '/lighter-jawns',
+  },
+  {
     key: 'vessel',
     id: 'vessel-icon',
     icon: '/assets/icons/vessel-icon.webp',
